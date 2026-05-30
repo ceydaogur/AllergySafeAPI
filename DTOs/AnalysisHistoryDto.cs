@@ -1,0 +1,15 @@
+﻿namespace AllergySafeAPI.DTOs
+{
+    public class AnalysisHistoryDto
+    {
+        public int ProductId { get; set; }
+
+        public string ProductName { get; set; } = string.Empty;
+
+        public bool IsSafe { get; set; }
+
+        public string RiskNote { get; set; } = string.Empty;
+
+        public DateTime AnalyzedAt { get; set; }
+    }
+}
